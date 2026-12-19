@@ -1,7 +1,120 @@
 # GLOBAL COUNTRY DEVELOPMENT ANALYSIS, 2023 (A CAPSTONE PROJECT)
 A comparative analysis of economic performance, population, health, education, environmental sustainability and cost of living
-![]()
+
+
+![](introductory_image.png)
 ## Executive Summary
 This project examines country-level development patterns using the Global Country Information Dataset 2023. It considers six themes: Global Economic Performance; Population and Urbanisation; Global Health and Well-being; Education and Human Development; Environmental Sustainability; and Cost of Living and Economic Pressure. The work follows a data-analysis workflow involving data preparation in Microsoft Excel, querying and statistical comparison in SQLite, and visual communication through Tableau dashboards.
 The analysis uses descriptive queries to identify countries with relatively high or low values for selected indicators, and correlation calculations to explore linear associations between selected pairs of variables. The findings are intended to support cross-country comparison and generate evidence-informed observations. They should not be interpreted as proof of causation, and the limitations of missing data, indicator definitions, measurement differences and currency units are considered throughout the report.
+## Introduction
+Countries differ in their economic structures, population sizes, health outcomes, education systems, environmental conditions and cost pressures. These dimensions are interconnected, and a country's performance in one area does not automatically mean that it performs equally well in other areas. For example, a country may have a large gross domestic product while continuing to experience unemployment, unequal access to healthcare or environmental pressures.
+The availability of country-level indicators makes it possible to compare development conditions across nations, identify notable differences and explore relationships between selected measures. This project uses the Global Country Information Dataset 2023 to turn raw country-level information into organised findings and visual summaries. Excel supports preparation of the dataset, SQLite supports structured analysis, and Tableau supports the presentation of findings through dashboards.
+## Background
+The Global Country Information Dataset 2023 contains indicators for countries around the world. Its fields cover population and geography, economic activity, employment and taxation, education, healthcare, environmental conditions and urbanisation. The dataset therefore provides a broad basis for examining development from more than one perspective.
+The cleaned working dataset used in this project contains 195 country records and 35 columns. The analysis focuses on selected indicators relevant to the six capstone themes rather than treating every column as an independent research topic.
+## Problem Statement
+Countries across the world experience varying levels of development across economic, social, environmental, demographic, healthcare, education and employment dimensions. Strong performance in one area may coexist with challenges in another. However, examining individual indicators in isolation can make it difficult to understand the broader development picture or identify countries that show contrasting strengths and challenges.
+Researchers, policymakers and development organisations require reliable comparisons and clear evidence to understand these differences. The problem addressed by this project is how to prepare, analyse and communicate country-level indicators in a way that reveals meaningful patterns, highlights selected disparities and supports informed discussion. The project uses the Global Country Information Dataset 2023 to investigate these issues through data cleaning, SQL analysis and visualisation.
+## Aim and Objectives
+The main aim of this project is to analyse selected global development indicators and communicate cross-country patterns using data-analysis tools.
+
+The specific objectives are to:
+
+•	prepare and clean the Global Country Information Dataset 2023 for analysis;
+
+
+•	examine differences between countries across six development themes;
+
+•	identify countries with comparatively high or low values for selected indicators;
+
+•	explore relationships between selected variables using correlation analysis;
+
+•	create Tableau visualisations and dashboards to communicate important patterns;
+
+•	draw evidence-informed conclusions and propose recommendations while recognising the limitations of the data.
+
+## Dataset Description
+This comprehensive dataset provides a wealth of information about all countries worldwide, covering a wide
+range of indicators and attributes. It encompasses demographic statistics, economic indicators, environmental
+factors, healthcare metrics, education statistics, and much more. With every country represented, this dataset
+offers a complete global perspective on various aspects of nations, enabling in-depth analyses and crosscountry comparisons.
+
+[Link to dataset:](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)
+
+Below are the columns present in the dataset.
+
+• Country: Name of the country.
+
+• Density (P/Km2): Population density measured in persons per square kilometer.
+
+• Abbreviation: Abbreviation or code representing the country.
+
+• Agricultural Land (%): Percentage of land area used for agricultural purposes.
+
+• Land Area (Km2): Total land area of the country in square kilometers.
+
+• Armed Forces Size: Size of the armed forces in the country.
+
+• Birth Rate: Number of births per 1,000 population per year.
+
+• Calling Code: International calling code for the country
+
+• Capital/Major City: Name of the capital or major city.
+
+• CO2 Emissions: Carbon dioxide emissions in tons.
+
+• CPI: Consumer Price Index, a measure of inflation and purchasing power.
+
+• CPI Change (%): Percentage change in the Consumer Price Index compared to the previous year.
+
+• Currency Code: Currency code used in the country.
+
+• Fertility Rate: Average number of children born to a woman during her lifetime.
+
+• Forested Area (%): Percentage of land area covered by forests.
+
+• Gasoline Price: Price of gasoline per liter in local currency.
+
+• GDP: Gross Domestic Product, the total value of goods and services produced in the country.
+
+• Gross Primary Education Enrollment (%): Gross enrollment ratio for primary education.
+
+• Gross Tertiary Education Enrollment (%): Gross enrollment ratio for tertiary education.
+
+• Infant Mortality: Number of deaths per 1,000 live births before reaching one year of age.
+
+• Largest City: Name of the country's largest city.
+
+• Life Expectancy: Average number of years a newborn is expected to live.
+
+• Maternal Mortality Ratio: Number of maternal deaths per 100,000 live births.
+
+• Minimum Wage: Minimum wage level in local currency.
+
+• Official Language: Official language(s) spoken in the country.
+
+• Out of Pocket Health Expenditure (%): Percentage of total health expenditure paid out-of-pocket by individuals.
+
+
+• Physicians per Thousand: Number of physicians per thousand people.
+
+• Population: Total population of the country.
+
+• Population Labor Force Participation (%): Percentage of the population that is part of the labor force.
+
+• Tax Revenue (%): Tax revenue as a percentage of GDP.
+
+• Total Tax Rate: Overall tax burden as a percentage of commercial profits.
+
+• Unemployment Rate (%): Percentage of the labor force that is unemployed.
+
+• Urban Population (%): Percentage of the population living in urban areas.
+
+• Latitude: Latitude coordinate of the country's location.
+
+• Longitude: Longitude coordinate of the country's location.
+
+|S/N| SUGGESTED INDICATORS| POSSIBLE DIRECTION
+
+
 ##
