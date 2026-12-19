@@ -114,7 +114,12 @@ Below are the columns present in the dataset.
 
 • Longitude: Longitude coordinate of the country's location.
 
-|S/N| SUGGESTED INDICATORS| POSSIBLE DIRECTION
+| S/N | THEME | SUGGESTED INDICATORS | POSSIBLE DIRECTION |
+|-----|--------|----------------------|-------------------|
+| 1   |   Global Economic Performance and Cost of Living & Economic Pressure |     GDP, unemployment, labour force participation, tax revenue, total tax rate, CPI, CPI change, CPI, CPI change, gasoline prices, minimum wage, unemployment, currency limitations | Economic comparisons, employment patterns, and relationships between indicators, Price-related indicators and economic pressures; careful currency interpretation              |
+| 2   |  Population & Urbanisation and Environmental Sustainability    |             Population, density, urban population, land area, birth rate, fertility rate , CO₂ emissions, forested area, agricultural land, population, land area     | Population distribution, urbanisation, and demographic contrasts, Environmental indicator patterns and country contrasts
+| 3   |     Global Health & Wellbeing and Education & Human Development               |       Life expectancy, infant mortality, maternal mortality, physicians, out-of pocket health expenditure, Primary and tertiary enrolment, life expectancy, GDP, demographics   |   Health indicator comparisons and possible associations, Education participation and comparisons with selected development indicator
+
 
 
 ##
