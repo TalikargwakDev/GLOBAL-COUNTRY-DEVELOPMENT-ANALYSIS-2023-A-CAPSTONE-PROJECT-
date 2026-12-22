@@ -39,7 +39,7 @@ range of indicators and attributes. It encompasses demographic statistics, econo
 factors, healthcare metrics, education statistics, and much more. With every country represented, this dataset
 offers a complete global perspective on various aspects of nations, enabling in-depth analyses and crosscountry comparisons.
 
-[Link to dataset:](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)
+[Link to dataset: Global Country Information Dataset 2023 ](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023)
 
 Below are the columns present in the dataset.
 
@@ -121,5 +121,54 @@ Below are the columns present in the dataset.
 | 3   |     Global Health & Wellbeing and Education & Human Development               |       Life expectancy, infant mortality, maternal mortality, physicians, out-of pocket health expenditure, Primary and tertiary enrolment, life expectancy, GDP, demographics   |   Health indicator comparisons and possible associations, Education participation and comparisons with selected development indicator
 
 
+## 6. Tools Used
+Tool	Application in the project
 
-##
+**Microsoft Excel**:	Used to inspect, clean and prepare the raw dataset, standardize field names, review missing values and save analysis-ready data.
+
+**SQLite**:	Used to query the cleaned dataset, filter valid records, rank countries, compare indicators and calculate correlations.
+
+**Tableau**:	Used to build charts and dashboards that communicate comparisons, distributions and relationships in a visual format.
+
+
+## Data Analysis Questions and Interpretation
+The following questions were organised according to the six themes in the capstone brief.
+
+**Global Economic Performance**
+
+**1. Which countries have the highest and lowest GDP among valid records?**
+
+This analysis identifies countries with the largest and smallest reported economic output among records with available GDP values. GDP reflects the size of an economy, but it does not measure income distribution or living standards on its own.
+
+
+![](image_1.png)![](image_2.png)
+
+
+**2. Which countries have the highest unemployment rates?**
+
+This ranking highlights countries with the largest reported shares of the labour force that are unemployed. It helps identify where employment challenges may be more pronounced, subject to differences in reporting and definitions.
+![Top 10 Highest Unemployment Rate](image_3.png)
+![Lowest Unemployment Rate](image_4.png)
+
+**3. What relationship, if any, is observed between GDP and unemployment?**
+
+The correlation calculated for GDP and unemployment was 0.0312. This is very close to zero and indicates a negligible positive linear association in the available records. It does not show that GDP has no possible connection with employment; it only indicates that this dataset does not show a meaningful linear relationship between these two measures.
+![](image_5.png)
+
+**4. How do labour force participation and tax indicators differ across selected countries?**
+
+This comparison examines labour-force participation alongside tax revenue and total tax rate. It shows how participation in the labour market and selected measures of taxation vary between countries. The indicators measure different concepts and should not be treated as interchangeable.
+
+![](image_6.png)
+![](image_7.png)
+![](image_8.png)
+![](image_9.png)
+![](image_10.png)
+![](image_11.png)
+
+
+**5. Which countries stand out across more than one economic indicator?**
+
+This analysis identifies countries that appear notable across multiple economic measures. Looking across indicators provides a broader picture than relying on a single ranking, although a high or low position does not automatically imply an overall development advantage.
+
+![](image_12.png)
