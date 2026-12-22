@@ -213,10 +213,34 @@ This analysis compares expected lifespan across countries and highlights differe
 
 This question examines countries with high reported infant mortality and maternal mortality ratios. These indicators can reveal serious maternal and child health challenges.
 
-![](image_15.png)
+![](image_53.png) ![](image_54.png)
 
 **3. What association is observed between physicians per thousand and life expectancy?**
-This analysis explores whether countries with more physicians per thousand residents tend to report higher life expectancy. The correlation value previously discussed was not independently confirmed, so it should not be published until the calculation and screenshot have been checked.
 
-4. How does out-of-pocket health expenditure vary across countries?
+This analysis explores whether countries with more physicians per thousand residents tend to report higher life expectancy. The correlation analysis produced a value of 0.7037, indicating a strong positive relationship between between physician availability and life expectancy. This suggests that countries with higher physician availability tend to experience better life expectancy outcomes. However, this association does not establish causation, as other factors, including healthcare infrastructure, income levels, nutrition and sanitation, may also influence life expectancy.
+
+![](image_55.png)
+
+**4. How does out-of-pocket health expenditure vary across countries?**
+![](image_56.png)
+![](image_57.png)
+
 This comparison examines the proportion of health expenditure paid directly by individuals or households. Higher out-of-pocket shares may indicate a greater direct financial burden, although interpretation also depends on health financing systems and service availability.
+Out-of-pocket health expenditure varies considerably across countries. Armenia (81.6%), Yemen (81.0%) and Azerbaijan (78.6%) recorded particularly high values, while Kiribati (0.2%), Tuvalu (0.7%) and Micronesia (2.5%) recorded very low values. This highlights differences in how healthcare is financed and the extent to which households bear direct healthcare costs.
+
+**Education and Human Development**
+
+**1. Which countries have the highest primary and tertiary gross enrolment ratios?**
+
+The rankings identify countries with high reported gross enrolment ratios at primary and tertiary levels. Gross enrolment ratios can exceed 100 per cent because the numerator may include students outside the official age group.
+![](image_19.png)![](image_21.png)
+
+**2. How do primary and tertiary enrolment compare?**
+This comparison examines participation at two different stages of education. Primary enrolment generally reflects access to foundational schooling, while tertiary enrolment reflects participation in post-secondary education. Differences between the two levels can point to contrasting patterns of access and progression.
+
+[INSERT SQLITE RESULT SCREENSHOT HERE]
+3. Are there countries with high primary enrolment but relatively low tertiary enrolment?
+This analysis is intended to identify countries where broad participation in primary education is not matched by similarly high tertiary enrolment. Such a pattern may suggest a need to investigate transition, affordability, capacity and access barriers; the data alone cannot identify the cause.
+[INSERT SQLITE RESULT SCREENSHOT HERE]
+4. What patterns are observed between education indicators and selected other indicators?
+The project calculated correlations between GDP and primary enrolment (-0.0041), GDP and tertiary enrolment (0.2119), primary enrolment and life expectancy (0.0949), and tertiary enrolment and life expectancy (0.7225). These values indicate, respectively, negligible, weak positive, very weak positive and strong positive linear associations in the analysed records. They do not establish causation.
