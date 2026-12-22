@@ -200,3 +200,23 @@ This question is intended to identify countries where the largest proportion of 
 This question brings together population size, population density and urbanisation to show how demographic conditions differ across countries. The reported population–urbanisation correlation was -0.0388, indicating an almost non-existent negative relationship between total population and urbanisation rate. This suggests that population size alone does not explain the level of urbanisation accross countries.
 
 ![](image_51.png)
+
+**Global Health and Well-being**
+
+**1. Which countries have the highest and lowest life expectancy?**
+
+This analysis compares expected lifespan across countries and highlights differences in population health outcomes. Life expectancy is a broad indicator influenced by many social, economic, environmental and healthcare factors.
+
+![](image_13.png) ![](image_14.png)
+
+**2. Which countries have the highest infant and maternal mortality indicators?**
+
+This question examines countries with high reported infant mortality and maternal mortality ratios. These indicators can reveal serious maternal and child health challenges.
+
+![](image_15.png)
+
+**3. What association is observed between physicians per thousand and life expectancy?**
+This analysis explores whether countries with more physicians per thousand residents tend to report higher life expectancy. The correlation value previously discussed was not independently confirmed, so it should not be published until the calculation and screenshot have been checked.
+
+4. How does out-of-pocket health expenditure vary across countries?
+This comparison examines the proportion of health expenditure paid directly by individuals or households. Higher out-of-pocket shares may indicate a greater direct financial burden, although interpretation also depends on health financing systems and service availability.
