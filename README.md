@@ -193,10 +193,10 @@ The comparison showed that the most populous countries do not necessarily have t
 
 This question is intended to identify countries where the largest proportion of residents live in urban areas. 
 
-![](image_40.png)
+![](image_50.png)
 
 **4. How do population, density, and urbanisation vary across the dataset?**
 
-This question brings together population size, population density and urbanisation to show how demographic conditions differ across countries. The reported population–urbanisation correlation was 0.9542, but this value should not be treated as a confirmed percentage-based relationship until the urbanisation field and its units have been validated.
-Verification note: Recheck the urbanisation column definition and values, then rerun the correlation if necessary. A very high correlation may arise if the field is an absolute urban population count rather than a percentage.
+This question brings together population size, population density and urbanisation to show how demographic conditions differ across countries. The reported population–urbanisation correlation was -0.0388, indicating an almost non-existent negative relationship between total population and urbanisation rate. This suggests that population size alone does not explain the level of urbanisation accross countries.
 
+![](image_51.png)
