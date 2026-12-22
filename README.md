@@ -172,3 +172,31 @@ This comparison examines labour-force participation alongside tax revenue and to
 This analysis identifies countries that appear notable across multiple economic measures. Looking across indicators provides a broader picture than relying on a single ranking, although a high or low position does not automatically imply an overall development advantage.
 
 ![](image_12.png)
+
+
+**Population and Urbanisation**
+
+**1. Which countries have the largest populations and highest population densities?**
+
+The population ranking identifies countries with the greatest total number of residents, while the density ranking identifies countries with the greatest number of people per square kilometre. These measures describe different aspects of population distribution.
+
+![](image_37.png) ![](image_38.png)
+
+**2. Do the most populous countries also have the highest population density?**
+
+The comparison showed that the most populous countries do not necessarily have the highest population density. For example, the results included Bangladesh with a density of 1,265 people per km², compared with China at 153 and the United States at 36. A country's total population is influenced by its overall size, while density also depends on land area.
+
+![](image_39.png)
+
+
+**3. Which countries have the highest urban population percentages?**
+
+This question is intended to identify countries where the largest proportion of residents live in urban areas. 
+
+![](image_40.png)
+
+**4. How do population, density, and urbanisation vary across the dataset?**
+
+This question brings together population size, population density and urbanisation to show how demographic conditions differ across countries. The reported population–urbanisation correlation was 0.9542, but this value should not be treated as a confirmed percentage-based relationship until the urbanisation field and its units have been validated.
+Verification note: Recheck the urbanisation column definition and values, then rerun the correlation if necessary. A very high correlation may arise if the field is an absolute urban population count rather than a percentage.
+
