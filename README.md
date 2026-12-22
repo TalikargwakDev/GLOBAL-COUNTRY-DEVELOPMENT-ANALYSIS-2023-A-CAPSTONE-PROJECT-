@@ -121,7 +121,7 @@ Below are the columns present in the dataset.
 | 3   |     Global Health & Wellbeing and Education & Human Development               |       Life expectancy, infant mortality, maternal mortality, physicians, out-of pocket health expenditure, Primary and tertiary enrolment, life expectancy, GDP, demographics   |   Health indicator comparisons and possible associations, Education participation and comparisons with selected development indicator
 
 
-## 6. Tools Used
+## Tools Used
 Tool	Application in the project
 
 **Microsoft Excel**:	Used to inspect, clean and prepare the raw dataset, standardize field names, review missing values and save analysis-ready data.
