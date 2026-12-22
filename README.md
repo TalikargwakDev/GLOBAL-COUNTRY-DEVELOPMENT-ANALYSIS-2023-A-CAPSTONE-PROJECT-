@@ -236,11 +236,84 @@ The rankings identify countries with high reported gross enrolment ratios at pri
 ![](image_19.png)![](image_21.png)
 
 **2. How do primary and tertiary enrolment compare?**
+
 This comparison examines participation at two different stages of education. Primary enrolment generally reflects access to foundational schooling, while tertiary enrolment reflects participation in post-secondary education. Differences between the two levels can point to contrasting patterns of access and progression.
 
-[INSERT SQLITE RESULT SCREENSHOT HERE]
-3. Are there countries with high primary enrolment but relatively low tertiary enrolment?
+
+![](enrollment_corelation.png)
+
+There is almost no linear association between primary and tertiary gross enrolment rates across the countries analysed.
+
+
+**3. Are there countries with high primary enrolment but relatively low tertiary enrolment?**
+
 This analysis is intended to identify countries where broad participation in primary education is not matched by similarly high tertiary enrolment. Such a pattern may suggest a need to investigate transition, affordability, capacity and access barriers; the data alone cannot identify the cause.
-[INSERT SQLITE RESULT SCREENSHOT HERE]
-4. What patterns are observed between education indicators and selected other indicators?
+
+![](enrollment_gap.png)
+
+**4. What patterns are observed between education indicators and selected other indicators?**
+
 The project calculated correlations between GDP and primary enrolment (-0.0041), GDP and tertiary enrolment (0.2119), primary enrolment and life expectancy (0.0949), and tertiary enrolment and life expectancy (0.7225). These values indicate, respectively, negligible, weak positive, very weak positive and strong positive linear associations in the analysed records. They do not establish causation.
+![](image_23.png) ![](image_24.png)
+
+
+**Environmental Sustainability**
+
+**1. Which countries have the highest reported CO₂ emissions?**
+
+This ranking identifies countries with the largest reported total CO₂ emissions. Total emissions are influenced by population, industrial activity, energy use and economic structure. They should not be confused with per-capita emissions.
+
+![](image_32.png)
+
+**2. Which countries have the highest forested area percentages?**
+
+This analysis identifies countries where forests account for a large share of total land area. A high forested-area percentage can be relevant to conservation discussions, but it does not by itself measure forest quality, biodiversity or the rate of deforestation.
+
+![](image_33.png)
+
+**3. How do agricultural land and forested area compare across countries?**
+
+This comparison shows how the reported shares of land used for agriculture and covered by forests differ between countries. The two measures describe separate land-use categories and should not automatically be assumed to add up to 100 per cent.
+
+![](image_34.png) 
+
+
+**4. What patterns or associations are observed between emissions and selected land indicators?**
+
+The calculated correlation between CO₂ emissions and agricultural land percentage was 0.0611, indicating an extremely weak positive linear association. The correlation between CO₂ emissions and forested area percentage was -0.2880, indicating a weak negative linear association. These results describe associations in the dataset and do not demonstrate that land coverage causes changes in emissions.
+
+![](image_35.png)
+![](image_36.png)
+
+**Cost of Living and Economic Pressure**
+
+**1. Which countries have the highest and lowest reported CPI change?**
+
+This analysis ranks countries by the reported percentage change in the Consumer Price Index. CPI change is used as an indicator of changes in the general price level, but it does not show that every household experiences the same change in its cost of living.
+
+![](IMAGE_26.png) ![](image_27.png)
+
+**2. How do gasoline prices compare, and what currency limitations affect interpretation?**
+
+This comparison identifies differences in reported gasoline prices. The dataset description specifies gasoline price per litre in local currency, so direct cross-country comparisons can be misleading unless the values have been converted consistently to a common currency and reference date. Subsidies, taxes and price controls may also influence reported prices.
+
+ ![](image_28.png) ![](image_29.png)
+
+
+**3. What relationship, if any, is observed between CPI change and unemployment?**
+
+The calculated correlation was 0.1119, indicating a very weak positive linear association between CPI change and unemployment in the available records. This is not strong evidence of a meaningful relationship and does not establish causation.
+![](image_30.png)
+
+**4. Which countries show notable differences across selected price indicators?**
+
+This comparison places CPI change alongside gasoline prices to identify countries where the two indicators differ notably. For example, the results shared included Venezuela (CPI change 254.9; gasoline price 0) and South Sudan (187.9; 0.28). A reported zero gasoline price should not automatically be interpreted as fuel being free; it may reflect a subsidy, price-control arrangement, missing or rounded data, or a reporting issue that needs verification.
+
+![](image_31.png)
+
+## Tableau Dashboard and Visualisation
+
+Tableau was used to present selected findings from the SQL analysis in a visual and accessible format. The dashboards are intended to help viewers compare countries, identify high and low values, and observe relationships between indicators without having to read every SQL result table. Visualisation also supports communication of the project's findings to audiences who may not work directly with SQL.
+The final dashboard commentary will be completed after the dashboard screenshots are reviewed. For each dashboard, document its title and theme, the worksheets or charts included, the indicators represented, any filters or interactive controls, and the main insight a viewer should take away. Avoid describing a chart or feature that is not visible in the actual dashboard.
+
+## 
