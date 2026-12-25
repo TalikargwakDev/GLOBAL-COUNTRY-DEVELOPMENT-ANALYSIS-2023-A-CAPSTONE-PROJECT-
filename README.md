@@ -321,4 +321,43 @@ The dashboards cover global development, economic performance and cost of living
 ![](population_urbanisation_2.png)
 ![](global_development_overview_2023.png)
 
-## 
+
+## Recommendations
+
+•	Economic planning should consider several indicators together, including GDP, unemployment, labour-force participation and taxation, rather than using GDP alone as a measure of development.
+
+•	Employment policies should be informed by country-specific labour-market conditions and by the quality and comparability of unemployment data.
+
+•	Countries should strengthen access to essential healthcare, including the availability of health professionals and measures that reduce excessive direct household health costs.
+
+•	Education planning should examine progression from primary to tertiary education and investigate barriers that may prevent students from continuing to higher levels.
+
+•	Environmental policies should consider total emissions alongside population, energy use, land use and forest conservation. Per-capita emissions and time-series data would provide additional context.
+
+•	Population planning should distinguish total population from population density and the proportion of residents living in urban areas.
+
+•	Price comparisons should use consistent currency conversions and clearly stated units. Policymakers should also consider local inflation, subsidies and household purchasing power.
+
+•	Future analysis should combine country-level indicators with reliable time-series and contextual data to better understand changes and possible drivers.
+
+## Limitations of the Study
+
+•	The dataset represents a particular reference period and does not, by itself, show long-term trends or changes over time.
+
+•	Some indicators contain missing values. Analyses that exclude missing records may use different country subsets, so results are not always based on an identical sample.
+
+•	Country-level indicators may be collected using different definitions, reporting standards or reference dates, which can affect comparability.
+
+•	Some monetary indicators, especially gasoline prices, may be reported in local currencies. Comparisons require consistent conversion and unit verification.
+
+•	Extreme or unusual values may reflect genuine conditions, data-entry issues or differences in measurement. They require validation rather than automatic deletion.
+
+•	Correlation measures linear association and does not establish causation or account for all relevant confounding factors.
+
+•	The project uses selected indicators and does not capture every dimension of national development, inequality or quality of life.
+
+## Conclusion
+
+This project demonstrates how data preparation, SQL analysis and visualisation can be combined to examine global development indicators across six themes. By cleaning the Global Country Information Dataset 2023, querying it in SQLite and presenting selected results in Tableau, the project creates a structured basis for cross-country comparison and evidence-informed discussion.
+The findings show that development indicators can tell different stories. Countries with large populations do not necessarily have the highest population density, and the observed relationships between economic, educational, health and environmental indicators vary in strength. The results should therefore be interpreted carefully, with attention to indicator definitions, missing information and the limits of correlation. Overall, the project highlights the value of data analytics in turning raw information into findings that can support research, planning and policy discussions.
+ 
