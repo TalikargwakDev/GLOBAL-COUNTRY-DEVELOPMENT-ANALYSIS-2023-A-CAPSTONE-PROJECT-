@@ -314,6 +314,11 @@ This comparison places CPI change alongside gasoline prices to identify countrie
 ## Tableau Dashboard and Visualisation
 
 Tableau was used to present selected findings from the SQL analysis in a visual and accessible format. The dashboards are intended to help viewers compare countries, identify high and low values, and observe relationships between indicators without having to read every SQL result table. Visualisation also supports communication of the project's findings to audiences who may not work directly with SQL.
-The final dashboard commentary will be completed after the dashboard screenshots are reviewed. For each dashboard, document its title and theme, the worksheets or charts included, the indicators represented, any filters or interactive controls, and the main insight a viewer should take away. Avoid describing a chart or feature that is not visible in the actual dashboard.
+These interactive dashboards visualise global development indicators across 195 countries using the 2023 dataset. Built in Tableau, they complement the SQL analysis by highlighting country rankings, geographical differences and associations between economic, social and environmental indicators.
+The dashboards cover global development, economic performance and cost of living, population and urbanisation, and environmental sustainability. They make it easier to compare countries and explore patterns that may not be immediately apparent in the raw data.
+![](global_economic_performance_2023.png)
+![](population_urbanisation_1.png)
+![](population_urbanisation_2.png)
+![](global_development_overview_2023.png)
 
 ## 
